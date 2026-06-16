@@ -1,0 +1,13 @@
+names:
+- Healthy Coral
+- Bleached Coral
+- Dead Coral
+- Dead Coral Algae
+- Band Disease
+- White Pox Disease
+- Bleached Disease
+nc: 7
+path: /home/ubuntu/Major Project/project_root/datasets/raw/disease-detection/coral_variants/wb_clahe
+test: test/images
+train: train/images
+val: val/images
