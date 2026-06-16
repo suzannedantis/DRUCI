@@ -1,0 +1,9 @@
+Dataset,Type,Size,Role
+UIEB,Paired,890,Supervised restoration
+EUVP-A,Unpaired,3205,Domain adaptation (poor)
+EUVP-B,Unpaired,3140,Domain adaptation (enhanced)
+SUIM,Segm.,1525,Perceptual/semantic guidance
+RUIE-UCCS,Benchmark,300,Color cast generalisation
+RUIE-UIQS,Benchmark,3630,Quality benchmark
+RUIE-UTTS,Benchmark,300,Turbidity benchmark
+Coral,Detection,4209,YOLOv11 downstream task
