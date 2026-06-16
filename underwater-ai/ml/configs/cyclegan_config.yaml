@@ -1,0 +1,36 @@
+# CycleGAN Training Configuration
+model:
+  generator_residual_blocks: 9
+  num_filters_discriminator: 64
+  in_channels: 3
+
+training:
+  epochs: 200
+  batch_size: 4            # Increase to 8 if GPU VRAM >= 16GB
+  image_size: 256
+  lr: 0.0002
+  betas: [0.5, 0.999]
+  decay_epoch: 100         # Start LR decay at epoch 100
+
+loss_weights:
+  lambda_cycle: 10.0
+  lambda_identity: 0.5
+  lambda_physics: 1.0
+  lambda_dark: 0.5
+  lambda_color: 1.0
+  lambda_gradient: 0.5
+
+data:
+  domain_a: datasets/raw/EUVP/unpaired/trainA   # hazy
+  domain_b: datasets/raw/EUVP/unpaired/trainB   # clear
+  val_split: 0.1
+
+checkpointing:
+  save_dir: ml/checkpoints
+  save_every_n_epochs: 10
+  monitor: loss_G
+  mode: min
+
+logging:
+  log_every_n_steps: 10
+  log_images_every_n_epochs: 5    # Save sample outputs to TensorBoard

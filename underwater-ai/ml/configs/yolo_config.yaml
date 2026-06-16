@@ -1,0 +1,38 @@
+# YOLOv11 Training Configuration
+model:
+  weights: yolo11n.pt      # yolo11s.pt for slightly better accuracy
+  task: detect
+
+training:
+  epochs: 100
+  batch: 16
+  imgsz: 640
+  optimizer: AdamW
+  lr0: 0.01
+  lrf: 0.01
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3
+  warmup_bias_lr: 0.1
+
+augmentation:
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  flipud: 0.1
+  fliplr: 0.5
+  mosaic: 1.0
+  mixup: 0.1
+  copy_paste: 0.1
+
+data:
+  config: ml/configs/duo_dataset.yaml
+  use_restored: true       # Set to true after CycleGAN training completes
+
+output:
+  project: runs/detect
+  name: underwater_yolo11
+  save_period: 10
+  plots: true
+  conf: 0.25
+  iou: 0.7

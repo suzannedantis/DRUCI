@@ -1,0 +1,15 @@
+# ml/configs/duo_dataset.yaml
+path: /data/DUO
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4   # number of classes
+names:
+  0: holothurian   # sea cucumber
+  1: echinus       # sea urchin
+  2: scallop
+  3: starfish
+
+# NOTE: URPC adds more classes:
+# echinus, holothurian, starfish, scallop (same 4), + waterweeds
