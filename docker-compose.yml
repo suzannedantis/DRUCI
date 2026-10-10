@@ -1,0 +1,35 @@
+# docker-compose.yml
+version: "3.9"
+services:
+  backend:
+    build: ./backend
+    ports: ["8000:8000"]
+    volumes:
+      - ./ml/checkpoints:/app/checkpoints
+      - ./static:/app/static
+    environment:
+      - DATABASE_URL=postgresql://user:pass@postgres:5432/underwater_ai
+      - MONGO_URL=mongodb://mongo:27017/underwater_ai
+    depends_on: [postgres, mongo]
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: pass
+      POSTGRES_DB: underwater_ai
+    volumes: [postgres_data:/var/lib/postgresql/data]
+
+  mongo:
+    image: mongo:7-jammy
+    volumes: [mongo_data:/data/db]
+
+  frontend:
+    build: ./frontend
+    ports: ["3000:80"]
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000
+
+volumes:
+  postgres_data:
+  mongo_data:
