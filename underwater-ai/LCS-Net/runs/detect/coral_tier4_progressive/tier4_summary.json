@@ -1,0 +1,44 @@
+{
+  "precision": 0.3534315116636581,
+  "recall": 0.2976323193714498,
+  "map50": 0.2884666755577097,
+  "map50_95": 0.18468002627983074,
+  "per_class_map50": {
+    "healthy_coral": 0.4361551879438658,
+    "bleached_coral": 0.004244522582748153,
+    "dead_coral": 0.4250003161465151
+  },
+  "per_class_map50_95": {
+    "healthy_coral": 0.27816059019231815,
+    "bleached_coral": 0.00239287577956961,
+    "dead_coral": 0.27348661286760445
+  },
+  "confusion_matrix": [
+    [
+      56.0,
+      1.0,
+      17.0,
+      190.0
+    ],
+    [
+      7.0,
+      1.0,
+      9.0,
+      42.0
+    ],
+    [
+      46.0,
+      2.0,
+      68.0,
+      221.0
+    ],
+    [
+      52.0,
+      20.0,
+      62.0,
+      0.0
+    ]
+  ],
+  "weights": "D:\\Major Project\\underwater-ai\\LCS-Net\\runs\\detect\\coral_tier4_progressive\\weights\\best.pt",
+  "per_class_csv": "D:\\Major Project\\underwater-ai\\LCS-Net\\runs\\detect\\coral_tier4_progressive\\per_class_ap_curves.csv"
+}
