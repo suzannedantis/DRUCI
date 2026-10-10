@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>LCS-Net Underwater Restoration Evaluation Gallery - Epoch 150</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #f8fafc; padding: 24px; margin: 0; }
+h1 { font-size: 24px; margin-bottom: 8px; color: #38bdf8; }
+.subtitle { color: #94a3b8; margin-bottom: 24px; font-size: 14px; }
+.table-container { overflow-x: auto; margin-bottom: 36px; background: #1e293b; border-radius: 12px; padding: 16px; border: 1px solid #334155; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 12px 16px; border-bottom: 1px solid #334155; font-size: 14px; }
+th { color: #38bdf8; font-weight: 600; }
+tr:hover { background: #33415544; }
+.best-badge { background: #0284c7; color: white; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(760px, 1fr)); gap: 24px; }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; padding: 16px; }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-weight: 600; font-size: 14px; }
+.card-img-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.img-box { text-align: center; font-size: 12px; color: #94a3b8; }
+.img-box img { width: 100%; border-radius: 6px; border: 1px solid #475569; }
+.img-label { margin-top: 4px; font-weight: 500; }
+</style>
+</head>
+<body>
+<h1>🌊 LCS-Net: Deep Physics-Guided Underwater Restoration</h1>
+<div class="subtitle">Complete Evaluation & Comparative Benchmarks on UIEB Validation Set (90 images) | <b>Evaluated on Epoch 150 Weights</b></div>
+
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>Evaluation Method</th>
+<th>PSNR (dB) ↑</th>
+<th>SSIM ↑</th>
+<th>MSE ↓</th>
+<th>MAE ↓</th>
+<th>UCIQE (Perceptual) ↑</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Raw Degraded Input</b></td>
+<td>16.99</td>
+<td>0.7646</td>
+<td>0.0296</td>
+<td>0.1258</td>
+<td>21.28</td>
+<td>Baseline</td>
+</tr>
+<tr>
+<td><b>Pure DCP (Physics)</b></td>
+<td>15.51</td>
+<td>0.7644</td>
+<td>0.0399</td>
+<td>0.1473</td>
+<td>24.72</td>
+<td>Non-learned prior</td>
+</tr>
+<tr>
+<td><b>LCS-Net (Epoch 100)</b></td>
+<td>22.36</td>
+<td>0.9200</td>
+<td>0.0079</td>
+<td>0.0670</td>
+<td>27.98</td>
+<td>Checkpoint 100</td>
+</tr>
+<tr style="background: #0284c722;">
+<td><b>LCS-Net (Epoch 150)</b></td>
+<td><b>22.29</b></td>
+<td><b>0.9218</b></td>
+<td><b>0.0081</b></td>
+<td><b>0.0675</b></td>
+<td><b>27.97</b></td>
+<td><span class="best-badge">EVALUATED (EPOCH 150)</span></td>
+</tr>
+<tr>
+<td><b>LCS-Net (Best Checkpoint)</b></td>
+<td>22.28</td>
+<td>0.9208</td>
+<td>0.0083</td>
+<td>0.0680</td>
+<td>27.59</td>
+<td>Min Val Loss</td>
+</tr>
+<tr>
+<td><b>Ground Truth Reference</b></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>29.11</td>
+<td>Target Oracle</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Visual Comparison Gallery (Epoch 150)</h2>
+<div class="gallery-grid">
+
+<div class="card">
+  <div class="card-header">
+    <span>105_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">24.59 dB</b> (+12.09 dB) | SSIM: <b>0.9522</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/105_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/105_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/105_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/105_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/105_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>118_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">24.94 dB</b> (+9.60 dB) | SSIM: <b>0.9277</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/118_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/118_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/118_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/118_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/118_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>120_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">22.20 dB</b> (+7.56 dB) | SSIM: <b>0.8808</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/120_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/120_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/120_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/120_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/120_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>12290.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">14.87 dB</b> (+6.47 dB) | SSIM: <b>0.7804</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/12290.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/12290.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/12290.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/12290.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/12290.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>122_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">25.14 dB</b> (+8.58 dB) | SSIM: <b>0.9311</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/122_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/122_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/122_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/122_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/122_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>130_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">21.20 dB</b> (+4.49 dB) | SSIM: <b>0.9137</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/130_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/130_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/130_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/130_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/130_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>133_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">22.09 dB</b> (+8.15 dB) | SSIM: <b>0.9364</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/133_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/133_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/133_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/133_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/133_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>15136.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">25.10 dB</b> (+10.43 dB) | SSIM: <b>0.9363</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/15136.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/15136.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/15136.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/15136.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/15136.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>155_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">22.71 dB</b> (+0.59 dB) | SSIM: <b>0.9570</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/155_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/155_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/155_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/155_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/155_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>156_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">21.48 dB</b> (+5.42 dB) | SSIM: <b>0.9549</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/156_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/156_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/156_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/156_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/156_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>161_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">24.01 dB</b> (+6.00 dB) | SSIM: <b>0.9646</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/161_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/161_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/161_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/161_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/161_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>1660.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">17.28 dB</b> (+7.23 dB) | SSIM: <b>0.9566</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/1660.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/1660.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/1660.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/1660.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/1660.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>166_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">20.51 dB</b> (+5.18 dB) | SSIM: <b>0.9364</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/166_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/166_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/166_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/166_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/166_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>170_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">18.15 dB</b> (+1.48 dB) | SSIM: <b>0.9287</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/170_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/170_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/170_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/170_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/170_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>1742.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">22.96 dB</b> (+1.94 dB) | SSIM: <b>0.9219</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/1742.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/1742.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/1742.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/1742.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/1742.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span>174_img_.png</span>
+    <span>Epoch 150: <b style="color:#38bdf8">18.78 dB</b> (+4.10 dB) | SSIM: <b>0.8348</b></span>
+  </div>
+  <div class="card-img-row">
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/input/174_img_.png">
+      <div class="img-label">Raw Input</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/alpha_maps/174_img_.png">
+      <div class="img-label">Alpha Gate Map</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_100/restored/174_img_.png">
+      <div class="img-label" style="color:#94a3b8">Epoch 100</div>
+    </div>
+    <div class="img-box">
+      <img src="../val_epoch_150/restored/174_img_.png">
+      <div class="img-label" style="color:#38bdf8; font-weight:bold">Epoch 150</div>
+    </div>
+    <div class="img-box">
+      <img src="../../project_root/datasets/processed/lcs_net/uieb/val/reference/174_img_.png">
+      <div class="img-label" style="color:#34d399">Ground Truth</div>
+    </div>
+  </div>
+</div>
+
+</div>
+</body>
+</html>
