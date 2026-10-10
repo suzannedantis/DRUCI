@@ -19,7 +19,7 @@ def compute_psnr_ssim(original: np.ndarray,
                                    multichannel=True, 
                                    channel_axis=2,
                                    data_range=1.0)
-    return {"PSNR": round(psnr, 3), "SSIM": round(ssim, 4)}
+    return {"PSNR": float(round(psnr, 3)), "SSIM": float(round(ssim, 4))}
 
 def compute_uiqm(image: np.ndarray) -> float:
     """
