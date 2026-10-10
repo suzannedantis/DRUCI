@@ -1,0 +1,72 @@
+{
+    "model_weights": "D:\\Major Project\\underwater-ai\\LCS-Net\\runs\\detect\\coral_unified_3class\\weights\\best.pt",
+    "dataset": "D:\\Major Project\\underwater-ai\\LCS-Net\\coral_health_unified_3class.yaml",
+    "epochs": 40,
+    "batch_size": 8,
+    "val_metrics": {
+        "overall_precision": 0.4884789535598724,
+        "overall_recall": 0.44042398642091646,
+        "overall_map50": 0.4598417958672772,
+        "overall_map50_95": 0.2978558677106928,
+        "per_class": {
+            "healthy_coral": {
+                "ap50": 0.5035022474653511,
+                "ap50_95": 0.3333638131486981
+            },
+            "bleached_coral": {
+                "ap50": 0.34363006636909854,
+                "ap50_95": 0.18853949457047667
+            },
+            "dead_coral": {
+                "ap50": 0.5323930737673819,
+                "ap50_95": 0.37166429541290363
+            }
+        }
+    },
+    "test_metrics": {
+        "overall_precision": 0.5156794668599712,
+        "overall_recall": 0.472232390018595,
+        "overall_map50": 0.46370327409062356,
+        "overall_map50_95": 0.3133657794575069,
+        "per_class": {
+            "healthy_coral": {
+                "ap50": 0.45019261236627145,
+                "ap50_95": 0.28472866483467923
+            },
+            "bleached_coral": {
+                "ap50": 0.3469431626058556,
+                "ap50_95": 0.1867157345993947
+            },
+            "dead_coral": {
+                "ap50": 0.5939740472997437,
+                "ap50_95": 0.46865293893844673
+            }
+        }
+    },
+    "test_confusion_matrix": [
+        [
+            102.0,
+            12.0,
+            15.0,
+            199.0
+        ],
+        [
+            16.0,
+            147.0,
+            1.0,
+            312.0
+        ],
+        [
+            31.0,
+            2.0,
+            41.0,
+            100.0
+        ],
+        [
+            147.0,
+            147.0,
+            9.0,
+            0.0
+        ]
+    ]
+}
