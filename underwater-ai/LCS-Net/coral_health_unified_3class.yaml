@@ -1,0 +1,7 @@
+path: D:/Major Project/project_root/datasets/processed/coral_unified_3class
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['healthy_coral', 'bleached_coral', 'dead_coral']

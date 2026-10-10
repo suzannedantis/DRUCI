@@ -1,0 +1,11 @@
+# Tier 2: Substrate-Mined & Class-Balanced Coral Health Dataset
+path: D:/Major Project/project_root/datasets/processed/coral_tier2_augmented
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names:
+  0: healthy_coral
+  1: bleached_coral
+  2: dead_coral

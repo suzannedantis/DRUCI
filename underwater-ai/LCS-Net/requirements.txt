@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision>=0.16
+opencv-python-headless>=4.8
+numpy>=1.24
+pillow>=10.0
+tqdm>=4.65
+
+# Optional but recommended: enables the guided-filter transmission-map
+# refinement in dcp.py (cv2.ximgproc). Without it, dcp.py automatically
+# falls back to a Gaussian-blur refinement, which is weaker but still works.
+# opencv-contrib-python-headless>=4.8
