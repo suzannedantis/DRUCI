@@ -1,0 +1,49 @@
+{
+    "run": "coral_tier1_balanced",
+    "epochs": 50,
+    "precision": 0.42653090923504405,
+    "recall": 0.3601422731857515,
+    "mAP50": 0.37658907165793165,
+    "mAP50_95": 0.2415408303497691,
+    "per_class": {
+        "healthy_coral": {
+            "AP@50": 0.5256360676206802,
+            "AP@50:95": 0.33971386054794583
+        },
+        "bleached_coral": {
+            "AP@50": 0.006566769952211131,
+            "AP@50:95": 0.004450782058854052
+        },
+        "dead_coral": {
+            "AP@50": 0.5975643774009037,
+            "AP@50:95": 0.38045784844250735
+        }
+    },
+    "confusion_matrix": {
+        "healthy_coral": [
+            80,
+            1,
+            12,
+            47
+        ],
+        "bleached_coral": [
+            0,
+            0,
+            1,
+            4
+        ],
+        "dead_coral": [
+            14,
+            0,
+            88,
+            44
+        ],
+        "background": [
+            67,
+            23,
+            55,
+            0
+        ]
+    },
+    "best_weights": "D:\\Major Project\\underwater-ai\\LCS-Net\\runs\\detect\\coral_tier1_balanced\\weights\\best.pt"
+}

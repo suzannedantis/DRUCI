@@ -1,0 +1,74 @@
+{
+    "restoration_checkpoint": "D:\\Major Project\\underwater-ai\\LCS-Net\\checkpoints\\best.pt",
+    "detection_weights": "D:\\Major Project\\underwater-ai\\CycleGAN-yolov11\\runs\\detect\\coral_restored_ours7\\weights\\best.pt",
+    "dataset": "CoralHealth Validation Set (233 images)",
+    "overall_metrics": {
+        "Precision": 0.38778623664853346,
+        "Recall": 0.31916934669236324,
+        "mAP50": 0.31051649857207164,
+        "mAP50_95": 0.1921737138629646
+    },
+    "per_class_metrics": {
+        "healthy_coral": {
+            "Precision": 0.6477739042412372,
+            "Recall": 0.3998157323847821,
+            "AP50": 0.4728870543927488,
+            "AP50_95": 0.2973428372268173
+        },
+        "bleached_coral": {
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "AP50": 0.0065134981591366955,
+            "AP50_95": 0.002152685138200484
+        },
+        "dead_coral": {
+            "Precision": 0.5155848057043633,
+            "Recall": 0.5576923076923077,
+            "AP50": 0.4521489431643294,
+            "AP50_95": 0.2770256192238759
+        },
+        "algae": {
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "AP50": 0.0,
+            "AP50_95": 0.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            68.0,
+            1.0,
+            12.0,
+            0.0,
+            60.0
+        ],
+        [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.0
+        ],
+        [
+            29.0,
+            0.0,
+            88.0,
+            0.0,
+            111.0
+        ],
+        [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        [
+            64.0,
+            23.0,
+            56.0,
+            0.0,
+            0.0
+        ]
+    ]
+}
