@@ -32,7 +32,7 @@ from fastapi.security import OAuth2PasswordBearer
 from backend.app.models.database import SessionLocal
 from sqlalchemy.orm import Session
 
-oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/api/auth/login")
+oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/api/auth/login", auto_error=False)
 
 def get_db():
     db = SessionLocal()
@@ -41,15 +41,29 @@ def get_db():
     finally:
         db.close()
 
+async def get_current_user_optional(
+    token: Optional[str] = Depends(oauth2_scheme),
+    db: Session = Depends(get_db)
+):
+    if not token:
+        return None
+    username = decode_access_token(token)
+    if username is None:
+        return None
+    from backend.app.models.schemas import User
+    return db.query(User).filter(User.username == username).first()
+
 async def get_current_user(
-    token: str = Depends(oauth2_scheme),
+    token: Optional[str] = Depends(oauth2_scheme),
     db: Session = Depends(get_db)
 ):
     credentials_exception = HTTPException(
         status_code=status.HTTP_401_UNAUTHORIZED,
-        detail="Could not validate credentials",
+        detail="Session expired or invalid credentials. Please log in again.",
         headers={"WWW-Authenticate": "Bearer"},
     )
+    if not token:
+        raise credentials_exception
     username = decode_access_token(token)
     if username is None:
         raise credentials_exception
