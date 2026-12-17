@@ -1,0 +1,31 @@
+# Dependencies & build artifacts
+node_modules/
+frontend/node_modules/
+frontend/build/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+!frontend/.env.production
+
+# Databases, generated inference outputs & large model weights
+*.db
+*.sqlite3
+static/results/*
+*.pt
+*.pth
+*.onnx
+
+# OS / IDE / Vercel
+.DS_Store
+Thumbs.db
+.vercel
