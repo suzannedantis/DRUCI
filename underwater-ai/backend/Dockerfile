@@ -2,7 +2,8 @@ FROM python:3.11-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    KMP_DUPLICATE_LIB_OK=TRUE
+    KMP_DUPLICATE_LIB_OK=TRUE \
+    PYTHONPATH="/app:/app/LCS-Net"
 
 WORKDIR /app
 
@@ -17,8 +18,8 @@ RUN pip install --no-cache-dir -r backend/requirements.txt
 COPY backend ./backend
 COPY ml ./ml
 COPY LCS-Net/dcp.py LCS-Net/model.py ./LCS-Net/
-COPY LCS-Net/checkpoints ./LCS-Net/checkpoints
-COPY LCS-Net/runs/detect/coral_unified_3class/weights ./LCS-Net/runs/detect/coral_unified_3class/weights
+COPY LCS-Net/checkpoints/best.pt ./LCS-Net/checkpoints/best.pt
+COPY LCS-Net/runs/detect/coral_unified_3class/weights/best.pt ./LCS-Net/runs/detect/coral_unified_3class/weights/best.pt
 COPY static/samples ./static/samples
 
 RUN mkdir -p static/results
