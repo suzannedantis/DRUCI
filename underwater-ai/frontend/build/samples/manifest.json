@@ -1,0 +1,5118 @@
+[
+  {
+    "id": "sample_1_bleach_reveal",
+    "sample_filename": "sample_1_bleach_reveal.jpg",
+    "title": "ROV Frame \u00b7 Bleaching Hidden in Haze",
+    "tag": "ROV \u00b7 14m",
+    "original_url": "/samples/sample_1_bleach_reveal_original.jpg",
+    "physics_url": "/samples/sample_1_bleach_reveal_physics.jpg",
+    "learned_url": "/samples/sample_1_bleach_reveal_learned.jpg",
+    "gating_url": "/samples/sample_1_bleach_reveal_gating.jpg",
+    "restored_url": "/samples/sample_1_bleach_reveal_restored.jpg",
+    "detections": [
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.325,
+        "bbox": [
+          2.5,
+          0.0,
+          639.2,
+          639.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.28,
+        "bbox": [
+          335.4,
+          415.1,
+          543.3,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.262,
+        "bbox": [
+          431.8,
+          5.6,
+          639.5,
+          638.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.262,
+        "bbox": [
+          338.0,
+          422.9,
+          543.4,
+          639.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.226,
+        "bbox": [
+          537.5,
+          12.8,
+          640.0,
+          632.4
+        ]
+      }
+    ],
+    "raw_detections": [
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.277,
+        "bbox": [
+          125.5,
+          0.7,
+          638.6,
+          639.3
+        ]
+      }
+    ],
+    "candidates_restored": [
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.325,
+        "bbox": [
+          2.5,
+          0.0,
+          639.2,
+          639.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.28,
+        "bbox": [
+          335.4,
+          415.1,
+          543.3,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.262,
+        "bbox": [
+          431.8,
+          5.6,
+          639.5,
+          638.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.262,
+        "bbox": [
+          338.0,
+          422.9,
+          543.4,
+          639.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.226,
+        "bbox": [
+          537.5,
+          12.8,
+          640.0,
+          632.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.206,
+        "bbox": [
+          354.4,
+          6.1,
+          548.7,
+          324.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.198,
+        "bbox": [
+          554.4,
+          301.0,
+          639.7,
+          635.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.195,
+        "bbox": [
+          0.3,
+          0.0,
+          638.4,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.193,
+        "bbox": [
+          2.3,
+          394.5,
+          182.1,
+          638.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.173,
+        "bbox": [
+          144.8,
+          379.9,
+          331.6,
+          638.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.173,
+        "bbox": [
+          0.6,
+          4.0,
+          244.0,
+          638.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.169,
+        "bbox": [
+          0.2,
+          7.4,
+          273.2,
+          638.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.167,
+        "bbox": [
+          181.4,
+          189.8,
+          421.2,
+          447.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.167,
+        "bbox": [
+          581.3,
+          139.1,
+          640.0,
+          576.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.158,
+        "bbox": [
+          9.1,
+          376.0,
+          310.5,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.158,
+        "bbox": [
+          542.8,
+          4.2,
+          640.0,
+          395.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.157,
+        "bbox": [
+          0.8,
+          0.4,
+          133.3,
+          169.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.154,
+        "bbox": [
+          519.7,
+          1.6,
+          640.0,
+          340.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.148,
+        "bbox": [
+          144.9,
+          1.9,
+          303.6,
+          266.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.141,
+        "bbox": [
+          0.9,
+          0.0,
+          144.5,
+          274.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.133,
+        "bbox": [
+          147.5,
+          0.3,
+          341.4,
+          266.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.133,
+        "bbox": [
+          554.4,
+          101.4,
+          640.0,
+          424.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.133,
+        "bbox": [
+          322.5,
+          110.1,
+          637.4,
+          639.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.13,
+        "bbox": [
+          143.8,
+          360.3,
+          347.6,
+          638.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.129,
+        "bbox": [
+          462.5,
+          101.3,
+          640.0,
+          456.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.129,
+        "bbox": [
+          491.5,
+          0.7,
+          639.8,
+          587.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.127,
+        "bbox": [
+          465.2,
+          299.8,
+          640.0,
+          637.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.127,
+        "bbox": [
+          0.0,
+          183.7,
+          142.6,
+          638.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.126,
+        "bbox": [
+          0.0,
+          143.1,
+          181.6,
+          440.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.124,
+        "bbox": [
+          135.6,
+          0.0,
+          619.2,
+          396.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.123,
+        "bbox": [
+          244.4,
+          219.5,
+          550.6,
+          639.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.122,
+        "bbox": [
+          296.4,
+          3.0,
+          519.1,
+          304.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.122,
+        "bbox": [
+          144.3,
+          391.2,
+          263.8,
+          537.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.121,
+        "bbox": [
+          593.6,
+          321.6,
+          640.0,
+          627.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.117,
+        "bbox": [
+          494.6,
+          0.0,
+          640.0,
+          164.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.116,
+        "bbox": [
+          0.4,
+          168.7,
+          123.1,
+          627.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.113,
+        "bbox": [
+          538.8,
+          371.2,
+          640.0,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.113,
+        "bbox": [
+          148.5,
+          61.3,
+          387.4,
+          400.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.113,
+        "bbox": [
+          172.2,
+          200.3,
+          438.6,
+          542.9
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.11,
+        "bbox": [
+          154.6,
+          487.3,
+          313.0,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.109,
+        "bbox": [
+          10.5,
+          0.0,
+          311.1,
+          258.9
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.107,
+        "bbox": [
+          136.9,
+          418.7,
+          264.2,
+          638.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.105,
+        "bbox": [
+          0.0,
+          1.5,
+          97.6,
+          408.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.105,
+        "bbox": [
+          266.2,
+          0.0,
+          522.5,
+          388.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.102,
+        "bbox": [
+          17.4,
+          0.0,
+          284.9,
+          352.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.101,
+        "bbox": [
+          5.7,
+          0.0,
+          331.4,
+          197.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.101,
+        "bbox": [
+          441.0,
+          86.6,
+          640.0,
+          410.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.101,
+        "bbox": [
+          162.2,
+          97.8,
+          279.9,
+          259.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.1,
+        "bbox": [
+          352.3,
+          517.3,
+          541.4,
+          639.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.099,
+        "bbox": [
+          0.0,
+          148.4,
+          82.8,
+          510.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.099,
+        "bbox": [
+          0.0,
+          389.5,
+          91.2,
+          638.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.099,
+        "bbox": [
+          181.7,
+          0.0,
+          406.0,
+          339.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.099,
+        "bbox": [
+          375.8,
+          385.0,
+          637.3,
+          639.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.097,
+        "bbox": [
+          262.6,
+          216.3,
+          354.0,
+          356.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.097,
+        "bbox": [
+          153.8,
+          0.1,
+          459.6,
+          197.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.096,
+        "bbox": [
+          548.7,
+          139.2,
+          639.9,
+          346.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.095,
+        "bbox": [
+          0.0,
+          0.0,
+          86.6,
+          253.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.095,
+        "bbox": [
+          129.9,
+          0.0,
+          374.5,
+          135.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.093,
+        "bbox": [
+          499.8,
+          0.0,
+          639.9,
+          168.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.092,
+        "bbox": [
+          163.5,
+          469.7,
+          383.5,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.091,
+        "bbox": [
+          150.2,
+          388.4,
+          576.9,
+          639.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.09,
+        "bbox": [
+          224.7,
+          0.2,
+          495.7,
+          196.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.089,
+        "bbox": [
+          377.2,
+          45.6,
+          636.8,
+          383.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.088,
+        "bbox": [
+          108.5,
+          506.3,
+          310.4,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.088,
+        "bbox": [
+          586.2,
+          15.3,
+          639.9,
+          363.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.087,
+        "bbox": [
+          205.2,
+          466.0,
+          525.7,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.087,
+        "bbox": [
+          291.4,
+          1.0,
+          496.6,
+          215.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.086,
+        "bbox": [
+          413.7,
+          0.0,
+          640.0,
+          211.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.086,
+        "bbox": [
+          92.5,
+          216.2,
+          301.4,
+          637.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.086,
+        "bbox": [
+          497.5,
+          0.0,
+          639.6,
+          79.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.086,
+        "bbox": [
+          123.4,
+          0.0,
+          315.4,
+          78.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.086,
+        "bbox": [
+          3.9,
+          0.0,
+          128.4,
+          83.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.085,
+        "bbox": [
+          334.5,
+          245.9,
+          632.0,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.085,
+        "bbox": [
+          254.2,
+          212.1,
+          392.8,
+          411.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.084,
+        "bbox": [
+          113.5,
+          63.2,
+          283.0,
+          371.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.082,
+        "bbox": [
+          301.2,
+          8.2,
+          398.2,
+          177.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.082,
+        "bbox": [
+          114.7,
+          7.6,
+          465.8,
+          534.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.081,
+        "bbox": [
+          446.5,
+          0.3,
+          640.0,
+          75.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.08,
+        "bbox": [
+          154.0,
+          195.2,
+          352.1,
+          584.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.079,
+        "bbox": [
+          389.6,
+          104.3,
+          547.5,
+          387.9
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.079,
+        "bbox": [
+          202.3,
+          482.1,
+          525.5,
+          639.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.078,
+        "bbox": [
+          0.0,
+          327.7,
+          69.9,
+          637.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.078,
+        "bbox": [
+          365.2,
+          119.8,
+          539.7,
+          312.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.078,
+        "bbox": [
+          392.0,
+          0.0,
+          640.0,
+          106.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.078,
+        "bbox": [
+          0.0,
+          337.3,
+          48.2,
+          638.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.077,
+        "bbox": [
+          155.1,
+          0.0,
+          637.0,
+          343.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.077,
+        "bbox": [
+          197.2,
+          0.0,
+          310.2,
+          203.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.076,
+        "bbox": [
+          249.8,
+          209.9,
+          354.2,
+          365.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.074,
+        "bbox": [
+          160.0,
+          0.6,
+          352.4,
+          112.9
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.074,
+        "bbox": [
+          554.8,
+          320.6,
+          640.0,
+          548.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.074,
+        "bbox": [
+          0.0,
+          418.7,
+          134.3,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.073,
+        "bbox": [
+          299.9,
+          2.5,
+          480.9,
+          139.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.073,
+        "bbox": [
+          165.8,
+          287.0,
+          537.4,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.073,
+        "bbox": [
+          570.1,
+          430.3,
+          639.9,
+          633.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.073,
+        "bbox": [
+          84.1,
+          131.8,
+          287.8,
+          570.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.073,
+        "bbox": [
+          387.9,
+          0.4,
+          526.7,
+          230.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.07,
+        "bbox": [
+          340.4,
+          99.0,
+          536.5,
+          434.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.07,
+        "bbox": [
+          230.5,
+          215.5,
+          410.8,
+          446.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.068,
+        "bbox": [
+          172.0,
+          555.8,
+          299.9,
+          639.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.066,
+        "bbox": [
+          252.7,
+          500.1,
+          353.8,
+          638.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.065,
+        "bbox": [
+          58.0,
+          380.9,
+          470.1,
+          639.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.065,
+        "bbox": [
+          49.8,
+          418.6,
+          204.4,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.065,
+        "bbox": [
+          126.9,
+          1.3,
+          301.4,
+          149.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.064,
+        "bbox": [
+          3.8,
+          0.0,
+          193.3,
+          136.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.064,
+        "bbox": [
+          237.7,
+          1.6,
+          408.1,
+          149.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.064,
+        "bbox": [
+          19.5,
+          0.0,
+          350.1,
+          92.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.064,
+        "bbox": [
+          387.7,
+          2.2,
+          523.7,
+          214.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.063,
+        "bbox": [
+          4.4,
+          476.6,
+          278.0,
+          639.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.062,
+        "bbox": [
+          255.5,
+          66.0,
+          456.8,
+          454.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.06,
+        "bbox": [
+          275.9,
+          0.5,
+          483.9,
+          76.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.06,
+        "bbox": [
+          373.7,
+          1.9,
+          478.9,
+          139.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.06,
+        "bbox": [
+          347.9,
+          475.7,
+          467.4,
+          639.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.059,
+        "bbox": [
+          572.9,
+          543.8,
+          640.0,
+          635.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.059,
+        "bbox": [
+          355.2,
+          593.9,
+          532.4,
+          639.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.058,
+        "bbox": [
+          210.1,
+          432.2,
+          343.3,
+          638.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.058,
+        "bbox": [
+          381.3,
+          0.0,
+          485.5,
+          130.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.057,
+        "bbox": [
+          425.5,
+          131.2,
+          562.4,
+          519.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.057,
+        "bbox": [
+          259.9,
+          98.8,
+          462.9,
+          454.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.057,
+        "bbox": [
+          302.3,
+          73.7,
+          377.2,
+          182.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.057,
+        "bbox": [
+          0.0,
+          188.4,
+          120.3,
+          405.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.057,
+        "bbox": [
+          131.9,
+          7.9,
+          252.3,
+          239.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.056,
+        "bbox": [
+          281.4,
+          0.0,
+          534.9,
+          124.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.056,
+        "bbox": [
+          561.4,
+          201.4,
+          640.0,
+          426.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          0.0,
+          451.5,
+          57.2,
+          637.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          48.9,
+          0.0,
+          264.7,
+          61.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          191.7,
+          0.0,
+          294.2,
+          104.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          152.9,
+          312.6,
+          269.6,
+          514.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          167.0,
+          372.3,
+          335.3,
+          518.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.054,
+        "bbox": [
+          299.1,
+          491.2,
+          433.3,
+          639.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.054,
+        "bbox": [
+          534.0,
+          0.2,
+          639.7,
+          89.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.053,
+        "bbox": [
+          357.6,
+          98.0,
+          508.0,
+          296.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.053,
+        "bbox": [
+          218.8,
+          9.3,
+          377.0,
+          234.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          158.4,
+          117.8,
+          276.2,
+          261.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          594.3,
+          266.5,
+          640.0,
+          485.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.052,
+        "bbox": [
+          342.1,
+          14.4,
+          482.9,
+          248.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.052,
+        "bbox": [
+          190.3,
+          0.1,
+          406.5,
+          80.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          466.4,
+          436.4,
+          534.6,
+          533.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.052,
+        "bbox": [
+          70.8,
+          496.4,
+          276.2,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          363.5,
+          483.3,
+          635.9,
+          639.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.051,
+        "bbox": [
+          0.0,
+          2.0,
+          59.1,
+          184.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.051,
+        "bbox": [
+          433.2,
+          148.8,
+          530.0,
+          370.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.051,
+        "bbox": [
+          305.9,
+          31.6,
+          431.1,
+          222.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          0.0,
+          0.0,
+          100.8,
+          198.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.05,
+        "bbox": [
+          34.9,
+          0.0,
+          182.5,
+          198.0
+        ]
+      }
+    ],
+    "candidates_raw": [
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.508,
+        "bbox": [
+          0.0,
+          0.5,
+          640.0,
+          639.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.277,
+        "bbox": [
+          125.5,
+          0.7,
+          638.6,
+          639.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.162,
+        "bbox": [
+          143.8,
+          375.5,
+          342.6,
+          637.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.154,
+        "bbox": [
+          529.5,
+          56.6,
+          640.0,
+          635.3
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.152,
+        "bbox": [
+          0.6,
+          8.4,
+          287.5,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.15,
+        "bbox": [
+          341.9,
+          3.7,
+          560.0,
+          348.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.148,
+        "bbox": [
+          355.0,
+          419.3,
+          546.5,
+          639.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.14,
+        "bbox": [
+          410.8,
+          8.8,
+          639.3,
+          638.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.137,
+        "bbox": [
+          0.3,
+          18.3,
+          293.4,
+          639.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.128,
+        "bbox": [
+          132.4,
+          196.0,
+          469.7,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.128,
+        "bbox": [
+          546.8,
+          149.9,
+          639.7,
+          468.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.124,
+        "bbox": [
+          155.4,
+          0.0,
+          551.5,
+          374.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.12,
+        "bbox": [
+          0.1,
+          20.1,
+          145.3,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.105,
+        "bbox": [
+          580.8,
+          125.6,
+          640.0,
+          577.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.099,
+        "bbox": [
+          555.3,
+          282.6,
+          640.0,
+          635.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.098,
+        "bbox": [
+          369.0,
+          313.1,
+          640.0,
+          637.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.096,
+        "bbox": [
+          536.2,
+          2.3,
+          639.9,
+          377.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.095,
+        "bbox": [
+          132.7,
+          178.6,
+          426.4,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.088,
+        "bbox": [
+          459.8,
+          126.9,
+          640.0,
+          424.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.087,
+        "bbox": [
+          35.2,
+          280.3,
+          351.6,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.085,
+        "bbox": [
+          147.1,
+          3.2,
+          316.5,
+          263.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.082,
+        "bbox": [
+          0.5,
+          176.8,
+          92.6,
+          639.8
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.081,
+        "bbox": [
+          0.9,
+          16.1,
+          121.5,
+          637.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.078,
+        "bbox": [
+          0.0,
+          355.8,
+          67.7,
+          637.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.077,
+        "bbox": [
+          603.8,
+          184.6,
+          640.0,
+          639.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.077,
+        "bbox": [
+          0.8,
+          118.1,
+          120.9,
+          470.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.077,
+        "bbox": [
+          159.9,
+          124.0,
+          427.5,
+          492.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.076,
+        "bbox": [
+          516.4,
+          371.0,
+          640.0,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.075,
+        "bbox": [
+          13.9,
+          123.3,
+          639.2,
+          639.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.075,
+        "bbox": [
+          435.3,
+          5.7,
+          639.0,
+          358.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.072,
+        "bbox": [
+          172.5,
+          112.0,
+          422.5,
+          472.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.072,
+        "bbox": [
+          280.7,
+          4.8,
+          508.3,
+          280.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.071,
+        "bbox": [
+          1.7,
+          0.2,
+          148.2,
+          248.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.071,
+        "bbox": [
+          153.0,
+          0.9,
+          517.2,
+          204.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.067,
+        "bbox": [
+          0.1,
+          372.1,
+          132.2,
+          639.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.067,
+        "bbox": [
+          566.4,
+          171.4,
+          639.9,
+          369.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.067,
+        "bbox": [
+          575.9,
+          545.7,
+          639.8,
+          614.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.066,
+        "bbox": [
+          191.5,
+          437.6,
+          563.3,
+          639.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.065,
+        "bbox": [
+          1.3,
+          259.3,
+          204.2,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.065,
+        "bbox": [
+          70.0,
+          0.0,
+          332.0,
+          347.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.064,
+        "bbox": [
+          1.9,
+          0.0,
+          207.3,
+          397.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.062,
+        "bbox": [
+          4.8,
+          0.0,
+          132.3,
+          137.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          101.3,
+          492.8,
+          359.8,
+          639.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.06,
+        "bbox": [
+          0.2,
+          126.6,
+          47.3,
+          559.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.058,
+        "bbox": [
+          589.5,
+          364.1,
+          640.0,
+          631.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.057,
+        "bbox": [
+          130.5,
+          416.5,
+          256.4,
+          638.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.057,
+        "bbox": [
+          172.3,
+          10.7,
+          464.5,
+          380.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.057,
+        "bbox": [
+          407.1,
+          102.7,
+          584.3,
+          399.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.056,
+        "bbox": [
+          47.5,
+          75.5,
+          111.7,
+          166.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.056,
+        "bbox": [
+          257.4,
+          198.5,
+          575.7,
+          638.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.055,
+        "bbox": [
+          460.4,
+          445.3,
+          533.9,
+          517.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.055,
+        "bbox": [
+          38.7,
+          421.4,
+          169.8,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.054,
+        "bbox": [
+          242.5,
+          202.4,
+          393.2,
+          422.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.054,
+        "bbox": [
+          0.3,
+          404.3,
+          289.8,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.054,
+        "bbox": [
+          0.0,
+          439.1,
+          57.3,
+          637.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.053,
+        "bbox": [
+          54.4,
+          361.7,
+          631.0,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.052,
+        "bbox": [
+          2.4,
+          0.0,
+          322.5,
+          246.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          66.6,
+          83.3,
+          108.5,
+          147.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          415.3,
+          0.0,
+          637.8,
+          145.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.052,
+        "bbox": [
+          138.9,
+          0.0,
+          304.2,
+          231.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          0.0,
+          243.2,
+          73.0,
+          360.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          259.1,
+          213.9,
+          351.4,
+          350.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          163.4,
+          245.0,
+          236.4,
+          310.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.051,
+        "bbox": [
+          259.5,
+          213.9,
+          350.0,
+          353.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          500.0,
+          0.0,
+          638.9,
+          231.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          587.3,
+          11.7,
+          640.0,
+          350.5
+        ]
+      }
+    ],
+    "image_shape": [
+      640,
+      640
+    ],
+    "metrics": {
+      "PSNR": 14.904,
+      "SSIM": 0.8118000030517578,
+      "UIQM": 38.8955,
+      "UIQM_raw": 31.6199,
+      "alpha_mean": 0.239
+    },
+    "health": {
+      "health_score": 35.1,
+      "category": "Acute Thermal Bleaching Event",
+      "color": "orange",
+      "priority_level": "High / Emergency",
+      "cover_percentages": {
+        "healthy_coral_pct": 0.15,
+        "bleached_coral_pct": 99.53,
+        "dead_coral_pct": 0.0,
+        "total_coral_cover_pct": 99.69,
+        "substrate_cover_pct": 0.31
+      },
+      "relative_cover": {
+        "healthy_pct": 0.2,
+        "bleached_pct": 99.8,
+        "dead_pct": 0.0
+      },
+      "species_count": {
+        "healthy_coral": 3,
+        "bleached_coral": 2,
+        "dead_coral": 0
+      },
+      "total_organisms": 5,
+      "bleaching_prevalence": 0.4,
+      "bleaching_prevalence_pct": 40.0,
+      "dead_to_live_ratio": 0.0,
+      "dead_to_live_ratio_pct": 0.0,
+      "stress_fraction": 0.4,
+      "stress_fraction_pct": 40.0,
+      "stress_fraction_area_pct": 99.8,
+      "healthy_ratio": 0.6,
+      "bleached_ratio": 0.4,
+      "dead_ratio": 0.0,
+      "benthic_mortality_index": 0.0,
+      "bleaching_prevalence_index": 0.4,
+      "risk_flags": [
+        "\ud83d\udea8 Acute Bleaching Alert: 2 colonies (99.5% image cover, 40.0% prevalence) exhibiting active pigment loss."
+      ],
+      "primary_diagnosis": "Severe bleaching alert: Bleached lesions cover 99.5% of the total image area (99.8% of observed coral cover across 2 colonies). Bleaching prevalence is 40.0% (B/(H+B+D)). Symbiodiniaceae density is drastically reduced, leaving calcium carbonate skeletons exposed. Immediate thermal mitigation is required to avoid mass mortality.",
+      "recommendation": "Significant bleaching underway. Urgent cooling/shading intervention required.",
+      "action_plan": {
+        "immediate_actions": [
+          "Deploy surface shade cloths or solar reflection curtains over vulnerable nursery colonies (reduces irradiance stress by 30-50%).",
+          "Verify NOAA Coral Reef Watch Degree Heating Weeks (DHW); if DHW > 4, trigger regional Marine Protected Area (MPA) alert.",
+          "Implement temporary 14-day localized moratorium on tourist snorkeling, scuba diving, and boat motor wakes to minimize mechanical stress."
+        ],
+        "medium_term_interventions": [
+          "Conduct Pulse-Amplitude Modulation (PAM) fluorometry surveys to measure photosynthetic yield (Fv/Fm) of stressed corals.",
+          "Take biopsy cores from surviving unbleached colonies to identify heat-tolerant clades (e.g., Durusdinium trenchii).",
+          "Deploy automated cold-water upwelling / localized bubble aerators if tidal currents allow."
+        ],
+        "long_term_resilience": [
+          "Initiate micro-fragmentation and land-based nursery acclimation for thermally resilient coral genotypes.",
+          "Enhance herbivorous fish populations (Parrotfish, Surgeonfish) through fishing restrictions to prevent turf algae colonization on dying corals.",
+          "Establish automated sensor buoys for continuous SST, pH, and dissolved oxygen telemetry."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sample_2_early_bleach",
+    "sample_filename": "sample_2_early_bleach.jpg",
+    "title": "Diver Frame \u00b7 Early Bleaching Patch",
+    "tag": "Diver \u00b7 6m",
+    "original_url": "/samples/sample_2_early_bleach_original.jpg",
+    "physics_url": "/samples/sample_2_early_bleach_physics.jpg",
+    "learned_url": "/samples/sample_2_early_bleach_learned.jpg",
+    "gating_url": "/samples/sample_2_early_bleach_gating.jpg",
+    "restored_url": "/samples/sample_2_early_bleach_restored.jpg",
+    "detections": [
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.361,
+        "bbox": [
+          76.7,
+          1.8,
+          524.8,
+          557.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.299,
+        "bbox": [
+          47.7,
+          0.0,
+          520.9,
+          570.8
+        ]
+      }
+    ],
+    "raw_detections": [
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.297,
+        "bbox": [
+          225.2,
+          15.2,
+          522.0,
+          560.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.235,
+        "bbox": [
+          16.3,
+          1.0,
+          612.3,
+          615.2
+        ]
+      }
+    ],
+    "candidates_restored": [
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.361,
+        "bbox": [
+          76.7,
+          1.8,
+          524.8,
+          557.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.299,
+        "bbox": [
+          47.7,
+          0.0,
+          520.9,
+          570.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.143,
+        "bbox": [
+          503.3,
+          1.7,
+          639.9,
+          625.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.119,
+        "bbox": [
+          273.6,
+          3.8,
+          637.2,
+          609.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.118,
+        "bbox": [
+          514.9,
+          220.0,
+          639.7,
+          544.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.109,
+        "bbox": [
+          432.1,
+          220.0,
+          640.0,
+          597.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.092,
+        "bbox": [
+          410.6,
+          164.0,
+          640.0,
+          635.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.085,
+        "bbox": [
+          515.3,
+          217.3,
+          640.0,
+          529.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.084,
+        "bbox": [
+          231.0,
+          14.1,
+          517.9,
+          483.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.077,
+        "bbox": [
+          0.0,
+          325.8,
+          63.5,
+          638.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.077,
+        "bbox": [
+          430.5,
+          0.1,
+          640.0,
+          211.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.076,
+        "bbox": [
+          0.0,
+          364.4,
+          119.3,
+          638.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.073,
+        "bbox": [
+          0.4,
+          65.3,
+          118.9,
+          382.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.071,
+        "bbox": [
+          0.7,
+          347.3,
+          53.8,
+          638.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.07,
+        "bbox": [
+          155.6,
+          1.6,
+          561.7,
+          347.9
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.07,
+        "bbox": [
+          0.0,
+          2.1,
+          167.4,
+          315.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.063,
+        "bbox": [
+          0.0,
+          24.8,
+          132.0,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          599.9,
+          219.2,
+          639.7,
+          628.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          6.1,
+          5.2,
+          301.5,
+          610.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.06,
+        "bbox": [
+          258.1,
+          0.0,
+          606.0,
+          202.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.06,
+        "bbox": [
+          98.9,
+          197.0,
+          461.7,
+          628.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.059,
+        "bbox": [
+          0.0,
+          396.4,
+          153.5,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.059,
+        "bbox": [
+          0.0,
+          3.5,
+          228.8,
+          377.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          0.0,
+          51.3,
+          62.5,
+          395.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.054,
+        "bbox": [
+          0.0,
+          73.8,
+          84.0,
+          451.9
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.052,
+        "bbox": [
+          161.7,
+          2.0,
+          489.2,
+          267.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          155.0,
+          1.3,
+          492.1,
+          204.8
+        ]
+      }
+    ],
+    "candidates_raw": [
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.297,
+        "bbox": [
+          225.2,
+          15.2,
+          522.0,
+          560.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.235,
+        "bbox": [
+          16.3,
+          1.0,
+          612.3,
+          615.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.124,
+        "bbox": [
+          221.3,
+          47.4,
+          508.7,
+          515.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.114,
+        "bbox": [
+          480.7,
+          24.0,
+          639.0,
+          626.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.096,
+        "bbox": [
+          400.2,
+          6.6,
+          638.7,
+          624.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.093,
+        "bbox": [
+          499.0,
+          209.4,
+          640.0,
+          543.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.087,
+        "bbox": [
+          317.0,
+          16.8,
+          638.6,
+          631.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.08,
+        "bbox": [
+          98.9,
+          96.2,
+          452.3,
+          551.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.073,
+        "bbox": [
+          518.1,
+          210.8,
+          639.4,
+          599.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.072,
+        "bbox": [
+          0.0,
+          10.9,
+          192.1,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.071,
+        "bbox": [
+          0.0,
+          1.2,
+          194.6,
+          309.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.069,
+        "bbox": [
+          0.1,
+          374.7,
+          88.9,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.067,
+        "bbox": [
+          0.0,
+          345.7,
+          89.8,
+          638.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.063,
+        "bbox": [
+          0.5,
+          2.0,
+          134.5,
+          312.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.061,
+        "bbox": [
+          0.4,
+          52.7,
+          123.6,
+          386.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.06,
+        "bbox": [
+          417.9,
+          0.0,
+          640.0,
+          209.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.059,
+        "bbox": [
+          417.5,
+          202.1,
+          639.2,
+          533.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.059,
+        "bbox": [
+          0.6,
+          314.6,
+          45.5,
+          638.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.059,
+        "bbox": [
+          266.8,
+          23.9,
+          485.9,
+          366.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.058,
+        "bbox": [
+          62.0,
+          0.0,
+          528.2,
+          388.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.057,
+        "bbox": [
+          604.0,
+          215.8,
+          639.5,
+          634.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.057,
+        "bbox": [
+          440.3,
+          0.4,
+          640.0,
+          211.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          570.5,
+          211.1,
+          639.7,
+          580.2
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.054,
+        "bbox": [
+          448.3,
+          266.3,
+          639.6,
+          637.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.054,
+        "bbox": [
+          0.0,
+          0.6,
+          319.4,
+          445.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.054,
+        "bbox": [
+          253.7,
+          0.0,
+          632.9,
+          201.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          143.4,
+          271.5,
+          462.5,
+          583.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          0.0,
+          0.3,
+          204.2,
+          186.3
+        ]
+      }
+    ],
+    "image_shape": [
+      640,
+      640
+    ],
+    "metrics": {
+      "PSNR": 20.656,
+      "SSIM": 0.8934999704360962,
+      "UIQM": 13.5263,
+      "UIQM_raw": 9.5312,
+      "alpha_mean": 0.309
+    },
+    "health": {
+      "health_score": 35.5,
+      "category": "Acute Thermal Bleaching Event",
+      "color": "orange",
+      "priority_level": "High / Emergency",
+      "cover_percentages": {
+        "healthy_coral_pct": 0.54,
+        "bleached_coral_pct": 65.94,
+        "dead_coral_pct": 0.0,
+        "total_coral_cover_pct": 66.48,
+        "substrate_cover_pct": 33.52
+      },
+      "relative_cover": {
+        "healthy_pct": 0.8,
+        "bleached_pct": 99.2,
+        "dead_pct": 0.0
+      },
+      "species_count": {
+        "healthy_coral": 1,
+        "bleached_coral": 1,
+        "dead_coral": 0
+      },
+      "total_organisms": 2,
+      "bleaching_prevalence": 0.5,
+      "bleaching_prevalence_pct": 50.0,
+      "dead_to_live_ratio": 0.0,
+      "dead_to_live_ratio_pct": 0.0,
+      "stress_fraction": 0.5,
+      "stress_fraction_pct": 50.0,
+      "stress_fraction_area_pct": 99.2,
+      "healthy_ratio": 0.5,
+      "bleached_ratio": 0.5,
+      "dead_ratio": 0.0,
+      "benthic_mortality_index": 0.0,
+      "bleaching_prevalence_index": 0.5,
+      "risk_flags": [
+        "\ud83d\udea8 Acute Bleaching Alert: 1 colonies (65.9% image cover, 50.0% prevalence) exhibiting active pigment loss."
+      ],
+      "primary_diagnosis": "Severe bleaching alert: Bleached lesions cover 65.9% of the total image area (99.2% of observed coral cover across 1 colonies). Bleaching prevalence is 50.0% (B/(H+B+D)). Symbiodiniaceae density is drastically reduced, leaving calcium carbonate skeletons exposed. Immediate thermal mitigation is required to avoid mass mortality.",
+      "recommendation": "Significant bleaching underway. Urgent cooling/shading intervention required.",
+      "action_plan": {
+        "immediate_actions": [
+          "Deploy surface shade cloths or solar reflection curtains over vulnerable nursery colonies (reduces irradiance stress by 30-50%).",
+          "Verify NOAA Coral Reef Watch Degree Heating Weeks (DHW); if DHW > 4, trigger regional Marine Protected Area (MPA) alert.",
+          "Implement temporary 14-day localized moratorium on tourist snorkeling, scuba diving, and boat motor wakes to minimize mechanical stress."
+        ],
+        "medium_term_interventions": [
+          "Conduct Pulse-Amplitude Modulation (PAM) fluorometry surveys to measure photosynthetic yield (Fv/Fm) of stressed corals.",
+          "Take biopsy cores from surviving unbleached colonies to identify heat-tolerant clades (e.g., Durusdinium trenchii).",
+          "Deploy automated cold-water upwelling / localized bubble aerators if tidal currents allow."
+        ],
+        "long_term_resilience": [
+          "Initiate micro-fragmentation and land-based nursery acclimation for thermally resilient coral genotypes.",
+          "Enhance herbivorous fish populations (Parrotfish, Surgeonfish) through fishing restrictions to prevent turf algae colonization on dying corals.",
+          "Establish automated sensor buoys for continuous SST, pH, and dissolved oxygen telemetry."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sample_3_healthy_recover",
+    "sample_filename": "sample_3_healthy_recover.jpg",
+    "title": "Drone / Shallow \u00b7 Haze Misclassification",
+    "tag": "Shallow \u00b7 4m",
+    "original_url": "/samples/sample_3_healthy_recover_original.jpg",
+    "physics_url": "/samples/sample_3_healthy_recover_physics.jpg",
+    "learned_url": "/samples/sample_3_healthy_recover_learned.jpg",
+    "gating_url": "/samples/sample_3_healthy_recover_gating.jpg",
+    "restored_url": "/samples/sample_3_healthy_recover_restored.jpg",
+    "detections": [
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.626,
+        "bbox": [
+          0.4,
+          0.9,
+          640.0,
+          639.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.222,
+        "bbox": [
+          105.3,
+          0.3,
+          292.0,
+          190.8
+        ]
+      }
+    ],
+    "raw_detections": [
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.652,
+        "bbox": [
+          0.5,
+          1.4,
+          639.7,
+          639.6
+        ]
+      }
+    ],
+    "candidates_restored": [
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.626,
+        "bbox": [
+          0.4,
+          0.9,
+          640.0,
+          639.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.222,
+        "bbox": [
+          105.3,
+          0.3,
+          292.0,
+          190.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.168,
+        "bbox": [
+          111.7,
+          0.0,
+          290.2,
+          170.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.124,
+        "bbox": [
+          48.5,
+          0.0,
+          640.0,
+          256.0
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.112,
+        "bbox": [
+          0.0,
+          206.5,
+          639.8,
+          636.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.106,
+        "bbox": [
+          364.7,
+          1.0,
+          626.3,
+          226.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.103,
+        "bbox": [
+          385.5,
+          245.4,
+          633.1,
+          530.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.102,
+        "bbox": [
+          15.3,
+          206.7,
+          274.1,
+          634.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.096,
+        "bbox": [
+          107.7,
+          0.6,
+          421.1,
+          227.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.092,
+        "bbox": [
+          32.9,
+          242.3,
+          326.9,
+          492.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.09,
+        "bbox": [
+          302.4,
+          36.5,
+          639.8,
+          629.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.087,
+        "bbox": [
+          13.0,
+          403.8,
+          231.0,
+          634.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.081,
+        "bbox": [
+          481.3,
+          563.1,
+          637.9,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.078,
+        "bbox": [
+          407.1,
+          90.1,
+          574.9,
+          206.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.073,
+        "bbox": [
+          413.9,
+          377.3,
+          634.5,
+          636.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.07,
+        "bbox": [
+          323.4,
+          0.0,
+          637.1,
+          98.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.066,
+        "bbox": [
+          404.3,
+          79.9,
+          577.9,
+          197.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.066,
+        "bbox": [
+          568.2,
+          283.6,
+          640.0,
+          379.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.065,
+        "bbox": [
+          457.3,
+          494.8,
+          638.9,
+          639.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.064,
+        "bbox": [
+          376.0,
+          221.1,
+          433.7,
+          319.0
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.063,
+        "bbox": [
+          465.2,
+          384.7,
+          638.9,
+          638.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.062,
+        "bbox": [
+          57.0,
+          460.5,
+          193.0,
+          621.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.062,
+        "bbox": [
+          454.6,
+          104.7,
+          639.9,
+          504.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.062,
+        "bbox": [
+          192.1,
+          119.9,
+          225.1,
+          162.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          191.3,
+          0.1,
+          611.4,
+          158.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.057,
+        "bbox": [
+          26.2,
+          0.0,
+          337.0,
+          142.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.055,
+        "bbox": [
+          70.8,
+          0.0,
+          348.6,
+          336.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.054,
+        "bbox": [
+          477.0,
+          523.6,
+          526.3,
+          587.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.053,
+        "bbox": [
+          10.1,
+          189.5,
+          223.3,
+          472.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          370.6,
+          220.5,
+          428.4,
+          315.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          236.0,
+          131.7,
+          324.2,
+          223.0
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.05,
+        "bbox": [
+          372.2,
+          0.2,
+          639.2,
+          170.8
+        ]
+      }
+    ],
+    "candidates_raw": [
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.652,
+        "bbox": [
+          0.5,
+          1.4,
+          639.7,
+          639.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.133,
+        "bbox": [
+          214.5,
+          16.2,
+          638.7,
+          638.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.124,
+        "bbox": [
+          109.7,
+          1.0,
+          294.8,
+          173.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.104,
+        "bbox": [
+          105.9,
+          0.5,
+          335.9,
+          190.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.102,
+        "bbox": [
+          69.9,
+          0.0,
+          639.2,
+          252.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.095,
+        "bbox": [
+          17.8,
+          247.4,
+          282.9,
+          632.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.079,
+        "bbox": [
+          365.6,
+          0.8,
+          635.0,
+          221.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.075,
+        "bbox": [
+          410.7,
+          93.7,
+          639.8,
+          637.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.071,
+        "bbox": [
+          102.4,
+          0.2,
+          435.6,
+          339.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.069,
+        "bbox": [
+          413.2,
+          373.7,
+          635.6,
+          636.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.068,
+        "bbox": [
+          27.3,
+          0.3,
+          447.5,
+          629.5
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.065,
+        "bbox": [
+          118.1,
+          1.4,
+          565.2,
+          202.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.06,
+        "bbox": [
+          3.4,
+          372.0,
+          200.8,
+          637.6
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.06,
+        "bbox": [
+          372.2,
+          220.9,
+          429.1,
+          317.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.058,
+        "bbox": [
+          90.0,
+          260.1,
+          300.0,
+          534.2
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.056,
+        "bbox": [
+          342.9,
+          45.9,
+          639.1,
+          637.8
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.054,
+        "bbox": [
+          401.3,
+          265.1,
+          639.7,
+          630.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          479.1,
+          562.2,
+          638.5,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          204.0,
+          0.3,
+          640.0,
+          142.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          400.8,
+          265.7,
+          626.8,
+          532.5
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.05,
+        "bbox": [
+          465.4,
+          385.5,
+          639.6,
+          638.8
+        ]
+      }
+    ],
+    "image_shape": [
+      640,
+      640
+    ],
+    "metrics": {
+      "PSNR": 23.203,
+      "SSIM": 0.8902999758720398,
+      "UIQM": 26.3458,
+      "UIQM_raw": 17.7544,
+      "alpha_mean": 0.33
+    },
+    "health": {
+      "health_score": 100.0,
+      "category": "Healthy & Resilient Reef",
+      "color": "green",
+      "priority_level": "Routine Conservation",
+      "cover_percentages": {
+        "healthy_coral_pct": 99.73,
+        "bleached_coral_pct": 0.0,
+        "dead_coral_pct": 0.0,
+        "total_coral_cover_pct": 99.73,
+        "substrate_cover_pct": 0.27
+      },
+      "relative_cover": {
+        "healthy_pct": 100.0,
+        "bleached_pct": 0.0,
+        "dead_pct": 0.0
+      },
+      "species_count": {
+        "healthy_coral": 2,
+        "bleached_coral": 0,
+        "dead_coral": 0
+      },
+      "total_organisms": 2,
+      "bleaching_prevalence": 0.0,
+      "bleaching_prevalence_pct": 0.0,
+      "dead_to_live_ratio": 0.0,
+      "dead_to_live_ratio_pct": 0.0,
+      "stress_fraction": 0.0,
+      "stress_fraction_pct": 0.0,
+      "stress_fraction_area_pct": 0.0,
+      "healthy_ratio": 1.0,
+      "bleached_ratio": 0.0,
+      "dead_ratio": 0.0,
+      "benthic_mortality_index": 0.0,
+      "bleaching_prevalence_index": 0.0,
+      "risk_flags": [
+        "\u2705 Thriving Living Coral Cover: 99.7% benthic cover with robust structural rugosity."
+      ],
+      "primary_diagnosis": "Optimal ecological state: Healthy living corals cover 99.7% of benthic substrate (100.0% of coral community across 2 colonies). Stress fraction is low at 0.0% ((B+D)/(H+B+D)). High tissue pigmentation indicates active calcification and symbiotic dinoflagellate stability.",
+      "recommendation": "Ecosystem exhibits robust calcification. Continue baseline ecological monitoring.",
+      "action_plan": {
+        "immediate_actions": [
+          "Log survey transect data and photographic baseline into global coral reef monitoring database (GCRMN / Reef Check).",
+          "Verify water clarity and light attenuation (Secchi depth > 15m target).",
+          "Maintain standard marine park patrol schedules against illegal harvesting."
+        ],
+        "medium_term_interventions": [
+          "Conduct seasonal coral spawning monitoring (gamete bundle collection for cryopreservation).",
+          "Perform semi-annual benthic belt transects to detect early invasive crown-of-thorns starfish (COTS) outbreaks.",
+          "Engage local community and citizen science divers for ongoing reef stewardship."
+        ],
+        "long_term_resilience": [
+          "Designate zone as an IUCN Category Ia Strict Nature Reserve or high-protection replenishment sanctuary.",
+          "Protect contiguous mangrove and seagrass buffer zones that filter terrestrial sedimentation.",
+          "Maintain genetic library of local resilient coral mother colonies."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sample_4_mixed_rubble",
+    "sample_filename": "sample_4_mixed_rubble.jpg",
+    "title": "Survey Transect \u00b7 Mixed Healthy & Rubble",
+    "tag": "ROV \u00b7 18m",
+    "original_url": "/samples/sample_4_mixed_rubble_original.jpg",
+    "physics_url": "/samples/sample_4_mixed_rubble_physics.jpg",
+    "learned_url": "/samples/sample_4_mixed_rubble_learned.jpg",
+    "gating_url": "/samples/sample_4_mixed_rubble_gating.jpg",
+    "restored_url": "/samples/sample_4_mixed_rubble_restored.jpg",
+    "detections": [
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.839,
+        "bbox": [
+          0.2,
+          1.8,
+          639.1,
+          639.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.275,
+        "bbox": [
+          537.3,
+          454.2,
+          639.0,
+          640.0
+        ]
+      }
+    ],
+    "raw_detections": [
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.892,
+        "bbox": [
+          0.3,
+          0.0,
+          640.0,
+          639.3
+        ]
+      }
+    ],
+    "candidates_restored": [
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.839,
+        "bbox": [
+          0.2,
+          1.8,
+          639.1,
+          639.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.275,
+        "bbox": [
+          537.3,
+          454.2,
+          639.0,
+          640.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.21,
+        "bbox": [
+          0.0,
+          0.0,
+          400.2,
+          179.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.156,
+        "bbox": [
+          460.3,
+          427.0,
+          640.0,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.14,
+        "bbox": [
+          164.8,
+          226.3,
+          307.5,
+          327.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.138,
+        "bbox": [
+          163.5,
+          177.0,
+          363.1,
+          342.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.131,
+        "bbox": [
+          11.3,
+          365.6,
+          207.0,
+          638.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.127,
+        "bbox": [
+          38.9,
+          213.0,
+          160.7,
+          317.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.125,
+        "bbox": [
+          283.7,
+          487.5,
+          383.6,
+          630.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.12,
+        "bbox": [
+          106.7,
+          0.0,
+          396.9,
+          146.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.101,
+        "bbox": [
+          370.6,
+          10.9,
+          640.0,
+          340.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.096,
+        "bbox": [
+          529.4,
+          305.2,
+          639.9,
+          634.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.094,
+        "bbox": [
+          273.4,
+          421.8,
+          428.6,
+          638.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.093,
+        "bbox": [
+          22.7,
+          151.6,
+          377.2,
+          400.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.088,
+        "bbox": [
+          586.2,
+          459.5,
+          639.7,
+          639.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.085,
+        "bbox": [
+          400.0,
+          460.4,
+          520.6,
+          635.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.081,
+        "bbox": [
+          296.7,
+          409.7,
+          533.4,
+          637.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.08,
+        "bbox": [
+          111.7,
+          435.6,
+          252.9,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.078,
+        "bbox": [
+          487.7,
+          418.8,
+          526.3,
+          460.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.074,
+        "bbox": [
+          9.0,
+          425.9,
+          129.7,
+          640.0
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.073,
+        "bbox": [
+          2.5,
+          0.0,
+          335.1,
+          195.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.072,
+        "bbox": [
+          415.2,
+          327.1,
+          447.4,
+          367.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.071,
+        "bbox": [
+          373.0,
+          457.8,
+          519.4,
+          635.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.071,
+        "bbox": [
+          42.7,
+          0.6,
+          373.6,
+          355.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.069,
+        "bbox": [
+          431.9,
+          159.8,
+          520.4,
+          292.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.069,
+        "bbox": [
+          138.4,
+          0.0,
+          365.2,
+          122.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.067,
+        "bbox": [
+          2.9,
+          1.1,
+          225.7,
+          203.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.066,
+        "bbox": [
+          412.1,
+          303.4,
+          640.0,
+          637.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.066,
+        "bbox": [
+          523.8,
+          202.5,
+          607.9,
+          290.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.065,
+        "bbox": [
+          29.6,
+          489.3,
+          216.2,
+          637.5
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.065,
+        "bbox": [
+          0.5,
+          344.8,
+          639.4,
+          639.4
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.065,
+        "bbox": [
+          528.6,
+          202.7,
+          607.2,
+          289.4
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.065,
+        "bbox": [
+          0.0,
+          0.0,
+          429.4,
+          114.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.063,
+        "bbox": [
+          25.0,
+          514.7,
+          121.1,
+          639.0
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.062,
+        "bbox": [
+          114.4,
+          0.0,
+          514.0,
+          150.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          432.0,
+          158.7,
+          615.8,
+          322.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.06,
+        "bbox": [
+          178.2,
+          234.0,
+          260.3,
+          318.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.059,
+        "bbox": [
+          369.1,
+          48.7,
+          485.2,
+          184.3
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.059,
+        "bbox": [
+          107.7,
+          430.8,
+          205.2,
+          632.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.059,
+        "bbox": [
+          106.4,
+          486.5,
+          202.3,
+          586.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.058,
+        "bbox": [
+          243.6,
+          150.8,
+          361.6,
+          265.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.056,
+        "bbox": [
+          94.2,
+          425.9,
+          194.1,
+          635.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.056,
+        "bbox": [
+          568.7,
+          460.8,
+          640.0,
+          554.4
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.056,
+        "bbox": [
+          512.6,
+          363.0,
+          638.7,
+          640.0
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.054,
+        "bbox": [
+          0.0,
+          0.0,
+          235.4,
+          324.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.054,
+        "bbox": [
+          240.0,
+          152.0,
+          362.2,
+          273.5
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.054,
+        "bbox": [
+          0.7,
+          76.3,
+          294.3,
+          637.5
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.054,
+        "bbox": [
+          601.0,
+          443.3,
+          640.0,
+          638.0
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.053,
+        "bbox": [
+          604.2,
+          361.3,
+          639.4,
+          412.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          3.1,
+          208.0,
+          144.5,
+          636.9
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.051,
+        "bbox": [
+          22.7,
+          546.5,
+          125.3,
+          639.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          25.3,
+          559.8,
+          179.8,
+          639.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          14.3,
+          64.6,
+          180.6,
+          366.6
+        ]
+      }
+    ],
+    "candidates_raw": [
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.892,
+        "bbox": [
+          0.3,
+          0.0,
+          640.0,
+          639.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.127,
+        "bbox": [
+          0.0,
+          0.0,
+          399.4,
+          186.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.098,
+        "bbox": [
+          0.0,
+          0.0,
+          383.2,
+          388.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.094,
+        "bbox": [
+          375.3,
+          103.3,
+          417.2,
+          141.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.094,
+        "bbox": [
+          463.2,
+          39.8,
+          498.3,
+          77.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.087,
+        "bbox": [
+          374.3,
+          97.6,
+          420.1,
+          141.3
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.086,
+        "bbox": [
+          0.3,
+          1.3,
+          379.3,
+          368.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.08,
+        "bbox": [
+          0.0,
+          0.0,
+          386.1,
+          195.3
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.075,
+        "bbox": [
+          1.7,
+          365.1,
+          639.3,
+          638.8
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.074,
+        "bbox": [
+          600.4,
+          362.7,
+          638.8,
+          412.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.074,
+        "bbox": [
+          60.8,
+          215.5,
+          138.3,
+          313.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.072,
+        "bbox": [
+          165.1,
+          234.6,
+          257.7,
+          323.5
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.071,
+        "bbox": [
+          445.6,
+          430.1,
+          522.5,
+          480.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.068,
+        "bbox": [
+          151.4,
+          163.4,
+          358.0,
+          353.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.068,
+        "bbox": [
+          20.5,
+          556.1,
+          186.1,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.063,
+        "bbox": [
+          436.1,
+          161.4,
+          521.4,
+          302.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.063,
+        "bbox": [
+          98.3,
+          596.1,
+          166.6,
+          638.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          237.9,
+          483.1,
+          381.4,
+          638.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          143.1,
+          0.0,
+          352.3,
+          123.3
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          357.1,
+          569.0,
+          518.9,
+          639.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.061,
+        "bbox": [
+          531.8,
+          360.5,
+          639.9,
+          639.9
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.06,
+        "bbox": [
+          370.5,
+          5.3,
+          640.0,
+          343.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.06,
+        "bbox": [
+          458.6,
+          296.3,
+          504.2,
+          323.4
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.058,
+        "bbox": [
+          412.6,
+          400.1,
+          640.0,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.057,
+        "bbox": [
+          161.2,
+          192.4,
+          285.8,
+          343.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.057,
+        "bbox": [
+          2.7,
+          356.8,
+          156.5,
+          636.9
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.056,
+        "bbox": [
+          2.3,
+          0.4,
+          371.1,
+          184.9
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.056,
+        "bbox": [
+          177.6,
+          316.1,
+          200.0,
+          337.7
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          96.9,
+          585.9,
+          165.9,
+          638.3
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.055,
+        "bbox": [
+          581.1,
+          215.5,
+          639.9,
+          273.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.055,
+        "bbox": [
+          448.1,
+          426.6,
+          524.3,
+          481.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.054,
+        "bbox": [
+          486.4,
+          417.8,
+          523.4,
+          477.7
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.053,
+        "bbox": [
+          365.7,
+          486.3,
+          533.6,
+          639.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.053,
+        "bbox": [
+          521.6,
+          201.2,
+          581.2,
+          296.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.053,
+        "bbox": [
+          328.2,
+          339.6,
+          538.9,
+          474.1
+        ]
+      },
+      {
+        "class": "dead_coral",
+        "class_id": 2,
+        "confidence": 0.053,
+        "bbox": [
+          372.8,
+          5.0,
+          640.0,
+          299.2
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.053,
+        "bbox": [
+          465.5,
+          464.4,
+          616.9,
+          640.0
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          45.2,
+          245.4,
+          127.6,
+          309.8
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          24.7,
+          571.7,
+          120.6,
+          639.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          148.2,
+          0.9,
+          478.9,
+          367.6
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.052,
+        "bbox": [
+          102.7,
+          0.4,
+          510.6,
+          158.1
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.051,
+        "bbox": [
+          564.0,
+          451.7,
+          640.0,
+          542.9
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.051,
+        "bbox": [
+          538.8,
+          568.4,
+          608.9,
+          627.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          435.2,
+          151.7,
+          599.2,
+          327.1
+        ]
+      },
+      {
+        "class": "bleached_coral",
+        "class_id": 1,
+        "confidence": 0.05,
+        "bbox": [
+          328.6,
+          356.2,
+          537.0,
+          474.5
+        ]
+      },
+      {
+        "class": "healthy_coral",
+        "class_id": 0,
+        "confidence": 0.05,
+        "bbox": [
+          3.9,
+          0.0,
+          188.7,
+          204.4
+        ]
+      }
+    ],
+    "image_shape": [
+      640,
+      640
+    ],
+    "metrics": {
+      "PSNR": 17.814,
+      "SSIM": 0.8475000262260437,
+      "UIQM": 29.4194,
+      "UIQM_raw": 23.0511,
+      "alpha_mean": 0.258
+    },
+    "health": {
+      "health_score": 0.0,
+      "category": "Critical / Severe Reef Collapse",
+      "color": "red",
+      "priority_level": "Critical Intervention",
+      "cover_percentages": {
+        "healthy_coral_pct": 0.02,
+        "bleached_coral_pct": 0.0,
+        "dead_coral_pct": 99.38,
+        "total_coral_cover_pct": 99.4,
+        "substrate_cover_pct": 0.6
+      },
+      "relative_cover": {
+        "healthy_pct": 0.0,
+        "bleached_pct": 0.0,
+        "dead_pct": 100.0
+      },
+      "species_count": {
+        "healthy_coral": 1,
+        "bleached_coral": 0,
+        "dead_coral": 1
+      },
+      "total_organisms": 2,
+      "bleaching_prevalence": 0.0,
+      "bleaching_prevalence_pct": 0.0,
+      "dead_to_live_ratio": 0.5,
+      "dead_to_live_ratio_pct": 50.0,
+      "stress_fraction": 0.5,
+      "stress_fraction_pct": 50.0,
+      "stress_fraction_area_pct": 100.0,
+      "healthy_ratio": 0.5,
+      "bleached_ratio": 0.0,
+      "dead_ratio": 0.5,
+      "benthic_mortality_index": 0.5,
+      "bleaching_prevalence_index": 0.0,
+      "risk_flags": [
+        "\ud83d\uded1 Severe Dead Rubble Cover: 99.4% image cover (1 patches, Dead-to-Live: 50.0%).",
+        "\u26a0\ufe0f Structural Erosion Risk: Loss of 3D reef framework and fish nursery shelter."
+      ],
+      "primary_diagnosis": "Severe reef degradation: Dead coral skeletons and rubble cover 99.4% of the substrate (100.0% of total coral area across 1 patches). Dead-to-Live ratio is 50.0% (D/(D+H)). Structural rugosity is compromised, leading to habitat loss and rapid bioerosion by turf algae.",
+      "recommendation": "Severe coral mortality. Immediate conservation intervention and substrate stabilization required.",
+      "action_plan": {
+        "immediate_actions": [
+          "Issue emergency reef restoration notice to local marine conservation authorities.",
+          "Assess substrate stability: determine whether rubble fields are shifting and grinding surviving recruits.",
+          "Enforce strict vessel anchoring bans; install permanent mooring buoys to prevent chain destruction."
+        ],
+        "medium_term_interventions": [
+          "Deploy Reef Stars / hexagonal steel restoration matrices over shifting rubble fields to stabilize the benthic floor.",
+          "Initiate manual macroalgal culling and herbivore enhancement to clear competitive space for natural larval recruitment.",
+          "Outplant fast-growing branching acroporids from regional gene banks onto consolidated substrate."
+        ],
+        "long_term_resilience": [
+          "Implement watershed catchment management to halt agricultural sediment runoff and coastal chemical discharge.",
+          "Construct artificial modular bio-rock / 3D-printed calcium carbonate reef structures to rebuild lost three-dimensional architecture.",
+          "Conduct annual photogrammetry and acoustic reef monitoring to track community recovery."
+        ]
+      }
+    }
+  }
+]
