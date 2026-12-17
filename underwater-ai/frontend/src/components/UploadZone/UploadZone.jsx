@@ -21,7 +21,11 @@ export default function UploadZone({ onResult }) {
       const { data } = await processImage(file, setUploadProgress);
       onResult(data);
     } catch (err) {
-      alert(err.response?.data?.detail || "Processing failed. Is the backend running?");
+      if (err.response?.status === 401) {
+        alert("Your session has expired. Please sign in again.");
+      } else {
+        alert(err.response?.data?.detail || "Processing failed. Is the backend running?");
+      }
     } finally {
       setUploading(false);
     }

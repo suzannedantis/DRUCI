@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --abyss: #04141F;
+  --teal: #0E7C86;
+  --cyan: #38BDF8;
+  --coral: #F97316;
+  --healthy: #10B981;
+  --bleached: #F5EFE6;
+  --dead: #8D7B68;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #04141F;
+  color: #E2F1F8;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #030F17;
+}
+::-webkit-scrollbar-thumb {
+  background: #0E7C86;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38BDF8;
+}
+
+/* Scan-line sweep for bounding boxes */
+@keyframes scanSweep {
+  0% {
+    top: 0%;
+    opacity: 0.95;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+.animate-scan-sweep {
+  animation: scanSweep 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Swaying coral */
+@keyframes coralSway {
+  0%,
+  100% {
+    transform: rotate(-2.5deg) skewX(-1deg);
+  }
+  50% {
+    transform: rotate(2.5deg) skewX(1deg);
+  }
+}
+.animate-coral-sway {
+  transform-origin: bottom center;
+  animation: coralSway 7s ease-in-out infinite;
+}
+.animate-coral-sway-slow {
+  transform-origin: bottom center;
+  animation: coralSway 10s ease-in-out infinite reverse;
+}
+
+/* Bubble rise */
+@keyframes bubbleRise {
+  0% {
+    transform: translateY(110vh) scale(0.6);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(-15vh) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
