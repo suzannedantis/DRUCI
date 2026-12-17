@@ -1,7 +1,7 @@
 # Dependencies & build artifacts
 node_modules/
-frontend/node_modules/
-frontend/build/
+underwater-ai/frontend/node_modules/
+underwater-ai/frontend/build/
 
 # Python
 __pycache__/
@@ -14,18 +14,22 @@ venv/
 .env
 .env.*
 !.env.example
-!frontend/.env.example
-!frontend/.env.production
+!underwater-ai/.env.example
+!underwater-ai/frontend/.env.example
+!underwater-ai/frontend/.env.production
 
-# Databases, generated inference outputs & large model weights
+# Local databases, uploads & large installers/weights
 *.db
 *.sqlite3
-static/results/*
+mongodb-data/
+underwater-ai/static/results/*
+!underwater-ai/static/results/.gitkeep
+*.exe
 *.pt
 *.pth
 *.onnx
 
-# OS / IDE / Vercel
+# OS / IDE
 .DS_Store
 Thumbs.db
 .vercel
