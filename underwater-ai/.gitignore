@@ -24,6 +24,8 @@ static/results/*
 *.pt
 *.pth
 *.onnx
+!LCS-Net/checkpoints/best.pt
+!LCS-Net/runs/detect/coral_unified_3class/weights/best.pt
 
 # OS / IDE / Vercel
 .DS_Store
