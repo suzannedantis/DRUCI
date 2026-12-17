@@ -1,0 +1,8 @@
+node_modules
+build
+.env.local
+.env.*.local
+Dockerfile
+nginx.conf
+netlify.toml
+.DS_Store
